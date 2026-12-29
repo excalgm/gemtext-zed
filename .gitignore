@@ -1,0 +1,10 @@
+# Zed compiles extension grammars into grammars/ during dev install
+grammars/
+
+# Node / build artifacts
+node_modules/
+package-lock.json
+*.wasm
+*.o
+*.so
+*.dylib
