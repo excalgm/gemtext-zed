@@ -1,0 +1,59 @@
+==================
+List items
+==================
+* item
+* 
+*  extra space
+
+---
+
+(document
+  (list_item
+    (list_marker)
+    (list_item_text))
+  (list_item
+    (list_marker))
+  (list_item
+    (list_marker)
+    (list_item_text)))
+
+==================
+Non-list lines
+==================
+*no-space
+*
+*	tab
+ * indented
+
+---
+
+(document
+  (text)
+  (text)
+  (text)
+  (text))
+
+==================
+Quote lines
+==================
+> quoted text
+>no-space
+>
+>> nested quote
+ > indented
+
+---
+
+(document
+  (quote
+    (quote_marker)
+    (quote_text))
+  (quote
+    (quote_marker)
+    (quote_text))
+  (quote
+    (quote_marker))
+  (quote
+    (quote_marker)
+    (quote_text))
+  (text))

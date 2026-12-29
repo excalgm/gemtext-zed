@@ -1,0 +1,78 @@
+==================
+Basic heading levels
+==================
+# Heading 1
+## Heading 2
+### Heading 3
+
+---
+
+(document
+  (heading1
+    (heading_marker)
+    (heading_text))
+  (heading2
+    (heading_marker)
+    (heading_text))
+  (heading3
+    (heading_marker)
+    (heading_text)))
+
+==================
+Headings without space, with tabs, and trailing whitespace
+==================
+#NoSpace
+##	Tab heading
+###   Trimmed   
+
+---
+
+(document
+  (heading1
+    (heading_marker)
+    (heading_text))
+  (heading2
+    (heading_marker)
+    (heading_text))
+  (heading3
+    (heading_marker)
+    (heading_text)))
+
+==================
+Empty headings
+==================
+#
+##   
+###	
+
+---
+
+(document
+  (heading1
+    (heading_marker))
+  (heading2
+    (heading_marker))
+  (heading3
+    (heading_marker)))
+
+==================
+Four hashes parsed as heading3
+==================
+#### Four hashes
+
+---
+
+(document
+  (heading3
+    (heading_marker)
+    (heading_text)))
+
+==================
+Indented hash is plain text
+==================
+ # not a heading
+
+---
+
+(document
+  (text))

@@ -1,0 +1,70 @@
+==================
+Spec link examples
+==================
+=> gemini://example.org/
+=> gemini://example.org/ An example link
+=> gemini://example.org/foo	Another example link at the same host
+=> foo/bar/baz.txt	A relative link
+=> 	gopher://example.org:70/1 A gopher link
+
+---
+
+(document
+  (link
+    (link_marker)
+    (link_uri))
+  (link
+    (link_marker)
+    (link_uri)
+    (link_label))
+  (link
+    (link_marker)
+    (link_uri)
+    (link_label))
+  (link
+    (link_marker)
+    (link_uri)
+    (link_label))
+  (link
+    (link_marker)
+    (link_uri)
+    (link_label)))
+
+==================
+Links without space and incomplete links
+==================
+=>https://example.org
+=>
+=>   
+=> gemini://example.org/   Trimmed label   
+
+---
+
+(document
+  (link
+    (link_marker)
+    (link_uri))
+  (link
+    (link_marker))
+  (link
+    (link_marker))
+  (link
+    (link_marker)
+    (link_uri)
+    (link_label)))
+
+==================
+Non-link lines
+==================
+=
+= foo
+==>
+ => indented
+
+---
+
+(document
+  (text)
+  (text)
+  (text)
+  (text))

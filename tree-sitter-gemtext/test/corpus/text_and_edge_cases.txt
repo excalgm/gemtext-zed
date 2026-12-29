@@ -1,0 +1,82 @@
+==================
+Plain text and blank lines
+==================
+Plain text line.
+
+`single backtick
+``double backtick
+=equals
+*star
+
+---
+
+(document
+  (text)
+  (blank_line)
+  (text)
+  (text)
+  (text)
+  (text))
+
+==================
+Mixed document without trailing newline
+==================
+# Title
+Text line
+=> gemini://example.org/ Link
+* Item
+> Quote
+---
+
+(document
+  (heading1
+    (heading_marker)
+    (heading_text))
+  (text)
+  (link
+    (link_marker)
+    (link_uri)
+    (link_label))
+  (list_item
+    (list_marker)
+    (list_item_text))
+  (quote
+    (quote_marker)
+    (quote_text)))
+
+==================
+UTF-8 and Cyrillic text
+==================
+# Привет мир
+=> gemini://example.org/ Ссылка на русском
+* Пункт списка
+> Цитата текста
+Обычная строка текста.
+```python
+print("Привет")
+```
+
+---
+
+(document
+  (heading1
+    (heading_marker)
+    (heading_text))
+  (link
+    (link_marker)
+    (link_uri)
+    (link_label))
+  (list_item
+    (list_marker)
+    (list_item_text))
+  (quote
+    (quote_marker)
+    (quote_text))
+  (text)
+  (preformat
+    (preformat_start
+      (preformat_marker)
+      (alt_text))
+    (preformat_text)
+    (preformat_end
+      (preformat_marker))))

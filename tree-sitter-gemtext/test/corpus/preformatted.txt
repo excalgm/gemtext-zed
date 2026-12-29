@@ -1,0 +1,138 @@
+==================
+Closed preformatted block with alt text
+==================
+```rust
+fn main() {}
+```
+
+---
+
+(document
+  (preformat
+    (preformat_start
+      (preformat_marker)
+      (alt_text))
+    (preformat_text)
+    (preformat_end
+      (preformat_marker))))
+
+==================
+Preformatted block with multi-word alt text and markup-like content
+==================
+```ASCII art
+# not a heading
+=> not a link
+* not a list
+> not a quote
+
+`single`
+``double``
+ ```indented
+```
+
+---
+
+(document
+  (preformat
+    (preformat_start
+      (preformat_marker)
+      (alt_text))
+    (preformat_text)
+    (preformat_end
+      (preformat_marker))))
+
+==================
+Empty closed preformatted block
+==================
+```
+```
+
+---
+
+(document
+  (preformat
+    (preformat_start
+      (preformat_marker))
+    (preformat_end
+      (preformat_marker))))
+
+==================
+Closing toggle ignores trailing text
+==================
+```
+hello
+```ignored
+# heading after
+
+---
+
+(document
+  (preformat
+    (preformat_start
+      (preformat_marker))
+    (preformat_text)
+    (preformat_end
+      (preformat_marker)
+      (preformat_end_text)))
+  (heading1
+    (heading_marker)
+    (heading_text)))
+
+==================
+Four-backtick opening and closing
+==================
+````
+line
+````
+
+---
+
+(document
+  (preformat
+    (preformat_start
+      (preformat_marker)
+      (alt_text))
+    (preformat_text)
+    (preformat_end
+      (preformat_marker)
+      (preformat_end_text))))
+
+==================
+Unclosed preformatted block at EOF with trailing newline
+==================
+```txt
+still preformatted
+
+---
+
+(document
+  (preformat
+    (preformat_start
+      (preformat_marker)
+      (alt_text))
+    (preformat_text)))
+
+==================
+Unclosed preformatted block at EOF without trailing newline
+==================
+```txt
+still preformatted
+---
+
+(document
+  (preformat
+    (preformat_start
+      (preformat_marker)
+      (alt_text))
+    (preformat_text)))
+
+==================
+Bare opening toggle at EOF
+==================
+```
+---
+
+(document
+  (preformat
+    (preformat_start
+      (preformat_marker))))
