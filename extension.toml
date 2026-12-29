@@ -1,0 +1,11 @@
+id = "gemtext"
+name = "Gemtext"
+version = "0.1.0"
+schema_version = 1
+authors = ["Stanislav <ae7erdev@disroot.org>"]
+description = "Gemtext (Gemini hypertext format) syntax highlighting, outline, and code block injections for Zed"
+
+[grammars.gemtext]
+repository = "file:///home/stanislav/Projects/gemtext-zed"
+rev = "75d9f134e8c751143f5ccfee892e3e0e4d6736e5"
+path = "tree-sitter-gemtext"

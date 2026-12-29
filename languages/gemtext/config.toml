@@ -1,0 +1,5 @@
+name = "Gemtext"
+grammar = "gemtext"
+path_suffixes = ["gmi", "raw_gmi"]
+tab_size = 4
+hard_tabs = false
