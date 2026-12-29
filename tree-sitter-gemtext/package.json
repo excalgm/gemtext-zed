@@ -1,0 +1,14 @@
+{
+  "name": "tree-sitter-gemtext",
+  "version": "0.1.0",
+  "description": "Tree-sitter grammar for Gemtext (Gemini hypertext format v0.24.1)",
+  "license": "MIT",
+  "main": "grammar.js",
+  "scripts": {
+    "generate": "tree-sitter generate --abi=14",
+    "test": "tree-sitter test"
+  },
+  "devDependencies": {
+    "tree-sitter-cli": "^0.25.0"
+  }
+}

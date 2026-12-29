@@ -1,0 +1,297 @@
+[
+  {
+    "type": "alt_text",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "blank_line",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "document",
+    "named": true,
+    "root": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "blank_line",
+          "named": true
+        },
+        {
+          "type": "heading1",
+          "named": true
+        },
+        {
+          "type": "heading2",
+          "named": true
+        },
+        {
+          "type": "heading3",
+          "named": true
+        },
+        {
+          "type": "link",
+          "named": true
+        },
+        {
+          "type": "list_item",
+          "named": true
+        },
+        {
+          "type": "preformat",
+          "named": true
+        },
+        {
+          "type": "quote",
+          "named": true
+        },
+        {
+          "type": "text",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "heading1",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "heading_marker",
+          "named": true
+        },
+        {
+          "type": "heading_text",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "heading2",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "heading_marker",
+          "named": true
+        },
+        {
+          "type": "heading_text",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "heading3",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "heading_marker",
+          "named": true
+        },
+        {
+          "type": "heading_text",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "heading_text",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "link",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "link_label",
+          "named": true
+        },
+        {
+          "type": "link_marker",
+          "named": true
+        },
+        {
+          "type": "link_uri",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "link_label",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "list_item",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "list_item_text",
+          "named": true
+        },
+        {
+          "type": "list_marker",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "list_item_text",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "preformat",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "preformat_end",
+          "named": true
+        },
+        {
+          "type": "preformat_start",
+          "named": true
+        },
+        {
+          "type": "preformat_text",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "preformat_end",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "preformat_end_text",
+          "named": true
+        },
+        {
+          "type": "preformat_marker",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "preformat_start",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "alt_text",
+          "named": true
+        },
+        {
+          "type": "preformat_marker",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "preformat_text",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "quote",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "quote_marker",
+          "named": true
+        },
+        {
+          "type": "quote_text",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "quote_text",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "text",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "heading_marker",
+    "named": true
+  },
+  {
+    "type": "link_marker",
+    "named": true
+  },
+  {
+    "type": "link_uri",
+    "named": true
+  },
+  {
+    "type": "list_marker",
+    "named": true
+  },
+  {
+    "type": "preformat_end_text",
+    "named": true
+  },
+  {
+    "type": "preformat_marker",
+    "named": true
+  },
+  {
+    "type": "quote_marker",
+    "named": true
+  }
+]
