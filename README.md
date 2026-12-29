@@ -1,5 +1,7 @@
 # Gemtext for Zed
 
+> Note: this extension was written by AI.
+
 Zed editor extension providing syntax highlighting, document outline, and code block language injections for **Gemtext** (Gemini hypertext format specification v0.24.1).
 
 ## Supported file formats
