@@ -23,14 +23,14 @@ All Gemtext v0.24.1 line types and both parser modes (normal and pre-formatted) 
 ## Local installation in Zed
 
 1. Open Zed and run **`zed: install dev extension`** from the command palette (or open **Extensions** → **Install Dev Extension**).
-2. Select this repository directory (`/home/stanislav/Projects/gemtext-zed`).
+2. Select this repository directory.
 3. Open any `.gmi` or `.raw_gmi` file.
 
 > Note: Installing a dev extension with a Tree-sitter grammar requires Rust (`wasm32-wasip2` target) and WASI SDK (Zed downloads WASI SDK automatically if missing).
 
 ## Publishing
 
-When pushing this repository to GitHub or Codeberg, update `extension.toml`:
+When pushing this repository to GitHub, update `extension.toml`:
 
 - Replace `[grammars.gemtext].repository` with the public Git repository URL (instead of `file://...`).
 - Optionally add a top-level `repository = "..."` field pointing to the remote repository.
